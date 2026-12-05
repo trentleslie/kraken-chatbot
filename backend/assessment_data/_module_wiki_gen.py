@@ -15,7 +15,7 @@ import argparse
 import json
 from pathlib import Path
 
-INDEX_URL = "https://phwiki.phenoma.ai/doc/biomapper-collection-index-UcTfYSTchm"
+INDEX_URL = "https://phwiki.phenome.health/doc/biomapper-collection-index-UcTfYSTchm"
 
 
 def _demote(md: str) -> str:
